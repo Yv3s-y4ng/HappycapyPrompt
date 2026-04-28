@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-serif: var(--font-serif), serif;
+}
+
+:root {
+  --bg: #fcfbf8;
+  --surface: #f9f6f1;
+  --border: #e8e2d9;
+  --primary: #2e2929;
+  --secondary: #6b7280;
+  --accent: #ff6b4a;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--primary);
+}
+
+.scrollbar-none {
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}

@@ -1,0 +1,30 @@
+# Large data files (generate locally with: cd scraper && python merge_all.py)
+data/prompts_opennana.json
+data/prompts_promptschat.json
+data/prompts_youmind.json
+
+# Screenshots and debug artifacts
+*.png
+*.jpg
+.playwright-mcp/
+
+# Debug data files
+data/debug_*.json
+data/promptschat_*.json
+data/youmind_*.json
+data/youmind_*.txt
+data/opennana_*.json
+data/opennana_*.txt
+
+# Python cache
+scraper/__pycache__/
+scraper/*.pyc
+*.pyc
+
+# Env files (keep .env.example)
+scraper/.env
+
+# Web build artifacts (web/ has its own .gitignore)
+web/node_modules/
+web/.next/
+web/public/prompts.json
